@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "next.config.js", "app/api/summarize/route.ts.bak"  ],
   "exclude": ["node_modules"]
 }
