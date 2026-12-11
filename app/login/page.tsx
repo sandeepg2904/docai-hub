@@ -1,8 +1,8 @@
 "use client";
 
-import { auth } from "@/lib/firebase";
-import { GoogleAuthProvider, signInWithPopup } from "firebase/auth";
 import { useState } from "react";
+import { auth } from "../../lib/firebase";
+import { GoogleAuthProvider, signInWithPopup } from "firebase/auth";
 
 export default function LoginPage() {
   const [user, setUser] = useState<any>(null);
@@ -29,15 +29,18 @@ export default function LoginPage() {
         display: "flex",
         justifyContent: "center",
         alignItems: "center",
+        background: "#111",
       }}
     >
       <div
         style={{
           width: "400px",
           padding: "30px",
-          border: "1px solid #ddd",
-          borderRadius: "10px",
+          border: "1px solid #333",
+          borderRadius: "12px",
           textAlign: "center",
+          background: "#1a1a1a",
+          color: "#fff",
         }}
       >
         <h1>Login to DocAI Hub</h1>
@@ -50,6 +53,9 @@ export default function LoginPage() {
             style={{
               padding: "12px 20px",
               cursor: "pointer",
+              borderRadius: "8px",
+              border: "none",
+              fontSize: "16px",
             }}
           >
             Sign In With Google
